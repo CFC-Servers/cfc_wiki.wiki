@@ -1,4 +1,4 @@
-### Welcome to the cfc wiki!
+# Welcome to the CFC Wiki!
 
 ## Projects
 * [PewPew](https://github.com/CFC-Servers/PewPew/wiki)
