@@ -2,8 +2,31 @@
 
 ## Projects
 
-* [test](test.com)
-*
-*
-*
-*
+*[cfc_wiki](https://github.com/CFC-Servers/cfc_wiki)
+*[PewPew](https://github.com/CFC-Servers/PewPew)
+*[cfc_apple_join_leave](https://github.com/CFC-Servers/cfc_apple_join_leave)
+*[cfc_pac_sweps](https://github.com/CFC-Servers/cfc_pac_sweps)
+*[gm_apg](https://github.com/CFC-Servers/gm_apg)
+*[cfc_waiter](https://github.com/CFC-Servers/cfc_waiter)
+*[cfc_performance_enhancements](https://github.com/CFC-Servers/cfc_performance_enhancements)
+*[cfc_pvp_movespeed](https://github.com/CFC-Servers/cfc_pvp_movespeed)
+*[cfc_restrict_propcore](https://github.com/CFC-Servers/cfc_restrict_propcore)
+*[cfc_e2_lib](https://github.com/CFC-Servers/cfc_e2_lib)
+*[cfc_m9k_stubber](https://github.com/CFC-Servers/cfc_m9k_stubber)
+*[cfc_restrict_sounds](https://github.com/CFC-Servers/cfc_restrict_sounds)
+*[cfc_player_model_regulator](https://github.com/CFC-Servers/cfc_player_model_regulator)
+*[cfc_remove_tabs](https://github.com/CFC-Servers/cfc_remove_tabs)
+*[cfc_join_steamgroup](https://github.com/CFC-Servers/cfc_join_steamgroup)
+*[fin2](https://github.com/CFC-Servers/fin2)
+*[cfc_auto_clean](https://github.com/CFC-Servers/cfc_auto_clean)
+*[cfc_nodrive](https://github.com/CFC-Servers/cfc_nodrive)
+*[cfc_random_spawn](https://github.com/CFC-Servers/cfc_random_spawn)
+*[cfc_mobile_spawnpoint_2](https://github.com/CFC-Servers/cfc_mobile_spawnpoint_2)
+*[cfc_spawn_protection](https://github.com/CFC-Servers/cfc_spawn_protection)
+*[cfc_lib](https://github.com/CFC-Servers/cfc_lib)
+*[rcon_status_parser](https://github.com/CFC-Servers/rcon_status_parser)
+*[cfc_cw2_enhancements](https://github.com/CFC-Servers/cfc_cw2_enhancements)
+*[cfc_restart](https://github.com/CFC-Servers/cfc_restart)
+*[damagecore](https://github.com/CFC-Servers/damagecore)
+*[cfc_noclip_speed](https://github.com/CFC-Servers/cfc_noclip_speed)
+*[python-valve](https://github.com/CFC-Servers/python-valve)
