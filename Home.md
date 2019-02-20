@@ -1,7 +1,6 @@
 # Welcome to the CFC Wiki!
 
 ## Projects
-* [PewPew](https://github.com/CFC-Servers/PewPew/wiki)
 * [cfc_apple_join_leave](https://github.com/CFC-Servers/cfc_apple_join_leave/wiki)
 * [cfc_auto_clean](https://github.com/CFC-Servers/cfc_auto_clean/wiki)
 * [cfc_cw2_enhancements](https://github.com/CFC-Servers/cfc_cw2_enhancements/wiki)
@@ -23,8 +22,3 @@
 * [cfc_restrict_sounds](https://github.com/CFC-Servers/cfc_restrict_sounds/wiki)
 * [cfc_spawn_protection](https://github.com/CFC-Servers/cfc_spawn_protection/wiki)
 * [cfc_waiter](https://github.com/CFC-Servers/cfc_waiter/wiki)
-* [damagecore](https://github.com/CFC-Servers/damagecore/wiki)
-* [fin2](https://github.com/CFC-Servers/fin2/wiki)
-* [gm_apg](https://github.com/CFC-Servers/gm_apg/wiki)
-* [python-valve](https://github.com/CFC-Servers/python-valve/wiki)
-* [rcon_status_parser](https://github.com/CFC-Servers/rcon_status_parser/wiki)
